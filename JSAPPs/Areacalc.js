@@ -1,0 +1,1 @@
+var choice = prompt("1. Area of a square\n 2. Area of a circle\n 3. Area of a rectangle")

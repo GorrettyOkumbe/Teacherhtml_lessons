@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS STUDENT_ (
+    IDNum TEXT PRIMARY KEY,
+    NAME TEXT NOT NULL,
+    GENDER TEXT,
+    AGE INTEGER,
+    EMAIL TEXT,
+    COUNTRY TEXT
+);
+
+INSERT INTO STUDENT_(IDNum, NAME, GENDER, AGE, EMAIL, COUNTRY) VALUES 
+    ('1', "TIRE", "FEMALE", 10, "tire@gmail.com", "Nigeria"),
+    ("2", "Mary", "FEAMLE", 11, "mary@gmail.com", "Kenya");
+    
+SELECT * FROM STUDENT_;
+
+--Query to select num of students
+
+SELECT COUNT(NAME) AS name FROM STUDENT_;
+SELECT COUNT(AGE) AS Ag FROM STUDENT_;
+
+SELECT SUM(AGE) FROM STUDENT_;
+

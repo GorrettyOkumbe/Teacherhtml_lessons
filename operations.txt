@@ -1,0 +1,2 @@
+Hello world.....am learning file handling in python
+ Python is fun
